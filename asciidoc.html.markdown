@@ -55,7 +55,7 @@ You don't need anything special for paragraphs.
 Add a blank line between paragraphs to seperate them.
 
 To create a line blank add a +
-and you will recieve a line break!
+and you will receive a line break!
 ```
 
 Formatting Text
